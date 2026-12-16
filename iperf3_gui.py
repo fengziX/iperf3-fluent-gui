@@ -19,7 +19,7 @@ from tkinter import filedialog
 import customtkinter as ctk
 
 APP_NAME = "iperf3 带宽测试"
-APP_VERSION = "1.1.1"
+APP_VERSION = "1.1.2"
 BASE_DIR = Path(__file__).resolve().parent
 CONFIG_PATH = BASE_DIR / "config.json"
 HISTORY_PATH = BASE_DIR / "history.json"

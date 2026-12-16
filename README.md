@@ -4,14 +4,15 @@ Windows 桌面版 iperf3 图形界面：填好地址点“开始测试”，实�
 
 ![界面截图](docs/screenshot.png)
 
-版本：v1.1.1
+版本：v1.1.2
 
 ## 运行
 
 双击 `run.bat`。
 
-- 首次使用先运行 `setup_venv.bat`（缺少 `.venv` 时 `run.bat` 会自动调用）：在项目内建虚拟环境并安装 `customtkinter`（清华镜像），不影响系统 Python。
-- 环境要求：Windows 10/11 x64，Python 3.12（64 位）。
+- 首次运行会自动查找本机 Python（`py -3` 启动器 / PATH 中的 `python` / 常见安装目录），在项目内创建 `.venv` 并安装 `customtkinter`（清华镜像，失败自动回退官方 PyPI），然后启动；不写死任何路径。
+- `.venv` 失效时（例如整个文件夹拷到另一台电脑）会自动重建；也可以手动运行 `setup_venv.bat`。
+- 环境要求：Windows 10/11 x64，系统已安装 Python 3.10+（含 tkinter，官方安装包默认自带）。
 - 也可以直接运行 `.venv\Scripts\python.exe iperf3_gui.py`。
 
 ## iperf3 可执行文件
