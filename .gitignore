@@ -1,0 +1,11 @@
+.venv/
+__pycache__/
+*.pyc
+config.json
+history.json
+*.exe
+*.dll
+_shot*
+docs/PROJECT.md
+docs/HANDOVER.md
+docs/CHANGELOG.md
